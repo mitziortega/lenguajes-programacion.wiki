@@ -1,1 +1,2 @@
-Welcome to the lenguajes-programacion wiki!
+ características del arraylist 
+a clase ArrayList en Java, es una clase que permite almacenar datos en memoria de forma similar a los Arrays, con la ventaja de que el numero de elementos que almacena, lo hace de forma dinámica, es decir, que no es necesario declarar su tamaño como pasa con los Arrays. 
